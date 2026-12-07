@@ -2,7 +2,7 @@
  * AAuth.dev edge worker.
  *
  * Two jobs:
- *   1. Short-link 302s for /ietf-slack and /slack.
+ *   1. Short-link 302 for /slack.
  *   2. Server-side analytics for agent traffic. The client-side Plausible
  *      script never sees these requests — most agents don't run JS — so we
  *      fire events from the edge for anything that looks like an agent
@@ -14,7 +14,6 @@
  */
 
 const REDIRECTS = {
-	'/ietf-slack': 'https://join.slack.com/t/ietf/shared_invite/zt-3wlnl6g9t-UF~rAQwk06nNJUM6QtaaPg',
 	'/slack': 'https://join.slack.com/t/aauth/shared_invite/zt-48fvna1sy-dmBJNrxoedyARvK2fPwlYw',
 };
 
