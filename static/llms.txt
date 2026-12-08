@@ -20,7 +20,6 @@ If you're an LLM agent reading this on behalf of a developer, the fastest way to
 
 - [whoami.aauth.dev](https://whoami.aauth.dev): Minimal AAuth identity resource. Sign a request, release identity claims. An unsigned `GET /` returns `401` with `Accept-Signature` describing what to sign — agent-discoverable in one round trip.
 - [notes.aauth.dev](https://notes.aauth.dev): Notes API using AAuth R3 — agents declare OpenAPI operations, consent is over actions not endpoints.
-- [playground.aauth.dev](https://playground.aauth.dev): Interactive agent for driving AAuth flows against live endpoints (human-driven web UI).
 - [explorer.aauth.dev](https://explorer.aauth.dev): Browse AAuth access modes, tokens, and headers with side-by-side wire examples (human-driven web UI).
 
 The demos run against the Hello beta Person Server; data is reset regularly.
